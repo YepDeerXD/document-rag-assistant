@@ -1,0 +1,7 @@
+tiktoken
+sentence-transformers
+qdrant-client
+rank-bm25
+pymorphy3
+pypdf>=6,<8
+python-docx>=1.2,<2
