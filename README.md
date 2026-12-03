@@ -56,13 +56,6 @@ python -m pip install -r requirements.txt
 python scripts/run_desktop.py
 ```
 
-Пример воспроизводимой проверки на семи вымышленных документах:
-
-```powershell
-python scripts/create_demo_docs.py
-python -m unittest discover -s tests -v
-```
-
 ## Состояние разработки
 
 Основные модули работы с документами, поиска и интерфейса реализованы. В [STATUS.md](docs/STATUS.md) описаны открытые проблемы точности, полноты и проверки ссылок. Проект не является готовой коммерческой системой; ответы требуют обращения к первоисточникам.
